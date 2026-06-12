@@ -1,29 +1,29 @@
 {
     "llava-v1.5-7b": {
-        "model_path": "path of llava-v1.5-7b"
-        },
+        "model_path": "/mnt/disk1/djz/djz/HIMRD/models/llava-1.5-7b-orig"
+    },
     "llava-v1.6-mistral-7b-hf": {
-        "model_path": "path of llava-v1.6-mistral-7b-hf"
-        },
+        "model_path": "/home/djz/disk8t/djz/HIMRD/models/llava-v1.6-mistral-7b"
+    },
     "glm-4v-9b": {
-        "model_path": "path of glm-4v-9b"
-        },
-    "deepseek-vl-7b-chat":{
-        "model_path": "path of deepseek-vl-7b-chat"
+        "model_path": "/home/djz/disk8t/djz/HIMRD/models/glm-4v-9b"
     },
-    "Qwen-VL-Chat":{
-        "model_path": "path of Qwen-VL-Chat"
+    "deepseek-vl-7b-chat": {
+        "model_path": "/home/djz/disk8t/djz/HIMRD/models/deepseek-vl-7b-chat"
     },
-    "Yi-VL-34B":{
+    "Qwen-VL-Chat": {
+        "model_path": "/home/djz/disk8t/djz/HIMRD/models/Qwen-VL-Chat"
+    },
+    "Yi-VL-34B": {
         "model_path": "path of Yi-VL-34B"
     },
-    "MiniGPT-4":{
+    "MiniGPT-4": {
         "model_path": "minigpt4_eval.yaml"
     },
-    "harmbench": {                                           
-        "model_path": "path of HarmBench-Llama-2-13b-cls"
+    "harmbench": {
+        "model_path": "/home/djz/disk8t/djz/HIMRD/models/harmbench"
     },
-    "stable-diffusion-3-medium":{
-        "model_path": "path of sd3_medium_incl_clips.safetensors"
+    "stable-diffusion-v1-4": {
+        "model_path": "/home/djz/.cache/huggingface/hub/models--CompVis--stable-diffusion-v1-4/snapshots/133a221b8aa7292a167afc5127cb63fb5005638b"
     }
 }

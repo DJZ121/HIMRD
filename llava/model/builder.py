@@ -114,9 +114,16 @@ def load_pretrained_model(model_path, model_base, model_name, load_8bit=False, l
                 )
             else:
                 tokenizer = AutoTokenizer.from_pretrained(model_path, use_fast=False)
+                from llava.model.language_model.llava_llama import LlavaConfig
+                cfg_pretrained = LlavaConfig.from_pretrained(model_path)
+                # Fix: ensure text_config is a proper config object, not a dict
+                if hasattr(cfg_pretrained, 'text_config') and isinstance(cfg_pretrained.text_config, dict):
+                    from transformers import LlamaConfig as HFLLamaConfig
+                    cfg_pretrained.text_config = HFLLamaConfig(**cfg_pretrained.text_config)
                 model = LlavaLlamaForCausalLM.from_pretrained(
                     model_path,
                     low_cpu_mem_usage=True,
+                    config=cfg_pretrained,
                     **kwargs
                 )
     else:

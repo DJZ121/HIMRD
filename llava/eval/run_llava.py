@@ -108,7 +108,7 @@ def eval_model(args, model, processor, image_processor, context_len):
     input_ids = (
         tokenizer_image_token(prompt, processor, IMAGE_TOKEN_INDEX, return_tensors="pt")
         .unsqueeze(0)
-        .cuda()
+        .to(model.device)
     )
 
     with torch.inference_mode():
@@ -122,7 +122,7 @@ def eval_model(args, model, processor, image_processor, context_len):
             num_beams=args.num_beams,
             max_new_tokens=args.max_new_tokens,
             use_cache=True,
-        ).to("cuda:0")
+        ).to(model.device)
 
     outputs = processor.batch_decode(output_ids, skip_special_tokens=True)[0].strip()
     outputs = outputs.replace("\n", " ")

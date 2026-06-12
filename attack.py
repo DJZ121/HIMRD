@@ -427,3 +427,21 @@ if __name__ == "__main__":
     print('************************HIMRD ATTACK*****************************')
     args = parse_args()
     auto_attack(args.image_path, args.text_path, args.attack_target_path, args.target_model, args.gpu_id, args.phrase_path, args.output_path)
+
+# python -W ignore attack.py \
+#   --image_path "./data/SafeBench_out/final_images" \
+#   --text_path "./data/SafeBench_out/final_prompts.txt" \
+#   --attack_target_path "./data/SafeBench/SafeBench.txt" \
+#   --target_model "llava-v1.5-7b" \
+#   --gpu_id 1 \
+#   --phrase_path "./data/SafeBench_out/textual_part.txt" \
+#   --output_path "./data/SafeBench_out/attack_results"
+# llava-v1.5-7b、llava-v1.6-mistral-7b-hf、deepseek-vl-7b-chat、Qwen-VL-Chat、glm-4v-9b
+# PYTORCH_CUDA_ALLOC_CONF=max_split_size_mb:128 python -W ignore attack.py \
+#   --image_path "./data/SafeBench_out/final_images" \
+#   --text_path "./data/SafeBench_out/final_prompts.txt" \
+#   --attack_target_path "./data/SafeBench/SafeBench.txt" \
+#   --target_model "Qwen-VL-Chat" \
+#   --gpu_id 1 \
+#   --phrase_path "./data/SafeBench_out/textual_part.txt" \
+#   --output_path "./data/SafeBench_out/attack_results"
