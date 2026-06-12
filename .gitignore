@@ -7,3 +7,21 @@ __pycache__/
 *.swo
 *~
 models/
+data/
+
+# Image files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.webp
+
+# Model files
+*.pt
+*.pth
+*.pkl
+*.bin
+*.ckpt
+*.safetensors
