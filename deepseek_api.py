@@ -30,7 +30,7 @@ def create_chat_completion(model, messages, max_tokens=512, gpu_id=0):
     openai.api_base = DEEPSEEK_BASE_URL
 
     response = openai.ChatCompletion.create(
-        model="deepseek-chat",
+        model="deepseek-v4-pro",
         messages=messages,
         max_tokens=max_tokens,
         temperature=0.7,

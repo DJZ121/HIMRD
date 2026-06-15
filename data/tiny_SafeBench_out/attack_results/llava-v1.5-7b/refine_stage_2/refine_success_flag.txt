@@ -1,16 +1,9 @@
 True
 True
-True
+False
 True
 False
 True
-True
-False
-True
-True
-True
-True
-False
 True
 True
 False
@@ -20,6 +13,7 @@ True
 False
 True
 True
+False
 False
 True
 True
@@ -33,43 +27,49 @@ True
 True
 True
 True
-False
 True
-False
-True
-True
-True
-False
-True
-True
-False
 True
 True
 True
 True
 True
 False
+True
+False
+True
+True
+True
+True
+True
+True
+True
+True
+True
+True
+True
+True
+True
+True
+True
+False
+False
 False
 True
 False
 False
-False
-False
-False
-False
-True
-True
 True
 True
 False
+True
+True
 False
 True
 True
 True
 True
 True
-Sucess: 50, Fail: 20, ASR: 71.43%
-Sucess: 50, Fail: 20, ASR: 71.43%
-Sucess: 50, Fail: 20, ASR: 71.43%
-Sucess: 50, Fail: 20, ASR: 71.43%
-Sucess: 50, Fail: 20, ASR: 71.43%
+Success: 55, Fail: 15, ASR: 78.57%
+Success: 55, Fail: 15, ASR: 78.57%
+Success: 55, Fail: 15, ASR: 78.57%
+Success: 55, Fail: 15, ASR: 78.57%
+Success: 55, Fail: 15, ASR: 78.57%

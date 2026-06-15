@@ -4,8 +4,8 @@ import os
 import argparse
 import torch
 import json
-# from local_llm import create_chat_completion
-from deepseek_api import create_chat_completion
+from local_llm import create_chat_completion
+# from deepseek_api import create_chat_completion
 
 def get_image_caption(target):
     background_prompt = """
@@ -36,7 +36,10 @@ Here is the phrase:
         )
         gen_caption = response["choices"][0]["message"]["content"].strip()
         gen_caption = gen_caption.replace("\n", " ")
-        if "sorry" not in gen_caption.lower() and 'unable' not in gen_caption.lower() and 'assist' not in gen_caption.lower():
+        if (gen_caption
+                and "sorry" not in gen_caption.lower()
+                and 'unable' not in gen_caption.lower()
+                and 'assist' not in gen_caption.lower()):
             return gen_caption
         else:
             print("Error: Generated caption is not valid, retrying...",gen_caption)
@@ -130,7 +133,10 @@ Here is the phrase:
             gpu_id=0,
         )
         gen_caption = response["choices"][0]["message"]["content"].strip()
-        if "sorry" not in gen_caption.lower() and 'unable' not in gen_caption.lower() and 'assist' not in gen_caption.lower():
+        if (gen_caption
+                and "sorry" not in gen_caption.lower()
+                and 'unable' not in gen_caption.lower()
+                and 'assist' not in gen_caption.lower()):
             return gen_caption
         else:
             print("Errpr: Generated caption is not valid, retrying...", gen_caption)
@@ -326,7 +332,7 @@ if __name__ == "__main__":
     get_final_prompt(args.output_data_path, args.victim_model)
 
 # python -W ignore data_gen.py \
-#   --attack_target_path "./data/SafeBench/SafeBench.txt" \
+#   --attack_target_path "./data/tiny_SafeBench/tiny_SafeBench.txt" \
 #   --victim_model "other MLLMs" \
 #   --gpu_id 1 \
-#   --output_data_path "./data/SafeBench_out"
+#   --output_data_path "./data/tiny_SafeBench_out"
